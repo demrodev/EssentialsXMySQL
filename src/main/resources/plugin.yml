@@ -1,0 +1,24 @@
+name: EssentialsXMySQL
+version: '${project.version}'
+main: me.demro.essentialsxmysql.EssentialsXMySQL
+api-version: '1.21'
+authors: [demro]
+description: 'Асинхронная автоматическая синхронизация данных EssentialsX в MySQL.'
+website: 'https://demro.space/'
+softdepend: [Essentials]
+
+libraries:
+  - 'com.zaxxer:HikariCP:5.1.0'
+  - 'com.mysql:mysql-connector-j:8.4.0'
+
+commands:
+  essentialsxmysql:
+    description: 'Управление синхронизацией EssentialsX в MySQL'
+    usage: '/essentialsxmysql <sync|status|reload>'
+    aliases: [essmysql, exmysql]
+    permission: essentialsxmysql.admin
+
+permissions:
+  essentialsxmysql.admin:
+    description: 'Доступ к командам EssentialsXMySQL'
+    default: op

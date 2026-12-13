@@ -1,0 +1,29 @@
+database:
+  host: localhost
+  port: 3306
+  database: essentials
+  username: root
+  password: ''
+  table-prefix: 'essx_'
+  pool-size: 6
+  connection-timeout-ms: 10000
+  use-ssl: false
+
+sync:
+  enabled: true
+  interval-seconds: 300
+  initial-delay-seconds: 10
+  batch-size: 500
+  delete-missing: false
+  log-successful-syncs: true
+  sections:
+    players: true
+    warps: true
+    kits: true
+
+source:
+  essentials-folder: 'Essentials'
+  resolve-names: true
+  min-file-age-seconds: 2
+
+debug: false
